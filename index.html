@@ -1,0 +1,296 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TIMEFOLD - Interactive History Archive</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <a href="#home" class="logo">TIMEFOLD.</a>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#timeline">Timeline</a>
+        <a href="#stories">Stories</a>
+        <a href="#compare">Compare Eras</a>
+        <a href="#figures">Figures</a>
+        <a href="#future">Future</a>
+        <a href="#saved">Saved Journey</a>
+    </nav>
+</header>
+
+<main>
+
+<!-- HOME SECTION -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <span class="eyebrow">AN INTERACTIVE HISTORY ARCHIVE</span>
+
+        <h1>TIME<br><span>FOLD.</span></h1>
+
+        <p>
+            Travel through the corridors of time.
+            Discover civilizations, explore historical
+            events and connect the past with the future.
+        </p>
+
+        <a href="#timeline" class="btn">
+            EXPLORE TIMELINE →
+        </a>
+    </div>
+</section>
+
+<!-- TIMELINE SECTION -->
+<section id="timeline">
+    <div class="container">
+
+        <span class="eyebrow">THE JOURNEY THROUGH TIME</span>
+
+        <h2>Historical Timeline</h2>
+
+        <p class="subtitle">
+            Explore the milestones that shaped humanity.
+        </p>
+
+        <div class="timeline" id="timelineContainer"></div>
+
+    </div>
+</section>
+
+<!-- STORIES SECTION -->
+<section id="stories">
+    <div class="container">
+
+        <span class="eyebrow">BEHIND THE MOMENTS</span>
+
+        <h2>Historical Stories</h2>
+
+        <div class="card-grid">
+
+            <article class="card">
+                <span>01 / CIVILIZATION</span>
+                <h3>Ancient Egypt</h3>
+                <p>
+                    Explore the pyramids, pharaohs
+                    and history of ancient Egypt.
+                </p>
+            </article>
+
+            <article class="card">
+                <span>02 / DISCOVERY</span>
+                <h3>Scientific Revolution</h3>
+                <p>
+                    Discover how scientific ideas
+                    transformed our understanding
+                    of the universe.
+                </p>
+            </article>
+
+            <article class="card">
+                <span>03 / MOVEMENT</span>
+                <h3>Industrial Revolution</h3>
+                <p>
+                    Learn how machines transformed
+                    industries and everyday life.
+                </p>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<!-- COMPARE ERAS -->
+<section id="compare">
+    <div class="container">
+
+        <span class="eyebrow">PAST VS PRESENT</span>
+
+        <h2>Compare Eras</h2>
+
+        <div class="compare-box">
+
+            <select id="era1">
+                <option value="Ancient Egypt">Ancient Egypt</option>
+                <option value="Ancient Greece">Ancient Greece</option>
+                <option value="Medieval Period">Medieval Period</option>
+                <option value="Modern Era">Modern Era</option>
+            </select>
+
+            <span class="vs">VS</span>
+
+            <select id="era2">
+                <option value="Modern Era">Modern Era</option>
+                <option value="Ancient Egypt">Ancient Egypt</option>
+                <option value="Ancient Greece">Ancient Greece</option>
+                <option value="Medieval Period">Medieval Period</option>
+            </select>
+
+            <button class="btn" id="compareBtn">
+                COMPARE ERAS
+            </button>
+
+        </div>
+
+        <div id="compareResult" class="result">
+            Select two eras to discover their differences.
+        </div>
+
+    </div>
+</section>
+
+<!-- HISTORICAL FIGURES -->
+<section id="figures">
+    <div class="container">
+
+        <span class="eyebrow">LEGENDS OF HISTORY</span>
+
+        <h2>Historical Figures</h2>
+
+        <div class="card-grid">
+
+            <article class="card">
+                <span>ANCIENT EGYPT</span>
+                <h3>Cleopatra</h3>
+                <p>
+                    Queen of Egypt known for her
+                    leadership and political influence.
+                </p>
+            </article>
+
+            <article class="card">
+                <span>RENAISSANCE</span>
+                <h3>Leonardo da Vinci</h3>
+                <p>
+                    Artist, inventor and thinker
+                    who influenced art and science.
+                </p>
+            </article>
+
+            <article class="card">
+                <span>MODERN SCIENCE</span>
+                <h3>Albert Einstein</h3>
+                <p>
+                    Physicist known for the
+                    theory of relativity.
+                </p>
+            </article>
+
+            <article class="card">
+                <span>SCIENTIFIC HISTORY</span>
+                <h3>Marie Curie</h3>
+                <p>
+                    Pioneering scientist known
+                    for research on radioactivity.
+                </p>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<!-- FUTURE SCENARIOS -->
+<section id="future">
+    <div class="container">
+
+        <span class="eyebrow">BEYOND THE PRESENT</span>
+
+        <h2>Future Scenarios</h2>
+
+        <div class="card-grid">
+
+            <article class="card">
+                <span>2030</span>
+                <h3>Smart Cities</h3>
+                <p>
+                    Imagine cities powered by
+                    connected technology.
+                </p>
+            </article>
+
+            <article class="card">
+                <span>2050</span>
+                <h3>Space Exploration</h3>
+                <p>
+                    Explore possible advances
+                    in human space exploration.
+                </p>
+            </article>
+
+            <article class="card">
+                <span>2100</span>
+                <h3>Future Society</h3>
+                <p>
+                    Imagine possible transformations
+                    in human civilization.
+                </p>
+            </article>
+
+        </div>
+
+        <p class="note">
+            These are hypothetical future scenarios,
+            not predictions.
+        </p>
+
+    </div>
+</section>
+
+<!-- SAVED JOURNEY -->
+<section id="saved">
+    <div class="container">
+
+        <span class="eyebrow">YOUR PERSONAL ARCHIVE</span>
+
+        <h2>Saved Journey</h2>
+
+        <p class="subtitle">
+            Save the historical events you want to revisit.
+        </p>
+
+        <div class="save-box">
+
+            <input
+                type="text"
+                id="saveInput"
+                placeholder="Enter an event or discovery"
+            >
+
+            <button class="btn" id="saveBtn">
+                SAVE EVENT +
+            </button>
+
+        </div>
+
+        <div id="savedList" class="saved-list"></div>
+
+    </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+
+    <div class="logo">TIMEFOLD.</div>
+
+    <p>
+        Explore the past.
+        Understand the present.
+        Imagine the future.
+    </p>
+
+    <p>
+        © 2026 TIMEFOLD |
+        Interactive History Archive
+    </p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
